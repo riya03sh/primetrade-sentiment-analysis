@@ -1,0 +1,11 @@
+activity_segment,sentiment,daily_pnl
+high_activity,extreme fear,6799.753651285715
+high_activity,extreme greed,8278.905235916667
+high_activity,fear,10225.88929891
+high_activity,greed,5387.784452232258
+high_activity,neutral,5652.453789276042
+low_activity,extreme fear,457.0202746363635
+low_activity,extreme greed,1720.77386224
+low_activity,fear,876.9353089969696
+low_activity,greed,1419.8700969201184
+low_activity,neutral,1128.530152222826
